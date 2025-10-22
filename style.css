@@ -1,0 +1,19 @@
+        body{
+            background: linear-gradient(135deg,#667eea ,#764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 97.5vh;
+        }
+
+        .clock{
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        #time{
+            font-size: 3rem;
+            color: #333;
+        }
